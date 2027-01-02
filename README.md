@@ -1,35 +1,50 @@
-# FashionMNIST-Neural-Net
-### 3) FashionMNIST Neural Net — `README.md`
+# FashionMNIST Neural Network
 
-```markdown
-# FashionMNIST Classifier (PyTorch)
+A simple fully connected neural network built with **PyTorch** to classify FashionMNIST clothing images into 10 categories.
 
-Train a small fully connected network to classify FashionMNIST clothing images into 10 classes.
+---
 
-## Architecture
+## Model Architecture
 
-- Input: 28×28 grayscale → flatten to 784
-- `Linear(784 → 256)` + ReLU
-- `Linear(256 → 128)` + ReLU
-- `Linear(128 → 10)`
-- Loss: `CrossEntropyLoss`
-- Optimizer: Adam (`lr=0.001`)
-- Batch size: 64 · Epochs: 5
+- Input: 28×28 grayscale image → flattened to 784 features
+- Linear(784 → 256) + ReLU
+- Linear(256 → 128) + ReLU
+- Linear(128 → 10)
+- Loss: CrossEntropyLoss
+- Optimizer: Adam (lr=0.001)
 
-## Stack
+---
 
-- PyTorch, torchvision
+## Tech Stack
 
-## Setup & run
+- Python
+- PyTorch
+- torchvision
+
+---
+
+## How to Run
 
 ```bash
 pip install torch torchvision
-python fashion_mnist.py
-Data downloads automatically to ./data.
+python main.py
+```
 
-Known fix before demos (Day 83)
-Call train mode correctly each epoch:
+The FashionMNIST dataset will download automatically.
 
-Python
+---
 
-model.train()  # not model.train
+## What I learned
+
+- Building a basic neural network in PyTorch
+- Training loop structure
+- Using activation functions (ReLU)
+- Working with image classification datasets
+
+---
+
+## Future Improvements
+
+- Add validation accuracy tracking
+- Try Convolutional Neural Network (CNN)
+- Experiment with different architectures and learning rates
